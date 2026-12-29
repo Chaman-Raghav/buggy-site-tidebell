@@ -1,0 +1,16 @@
+<h1>Guest passes</h1>
+<div class="grid-2">
+  <form id="gs-form" class="card" novalidate>
+    <h2>Bring a guest</h2>
+    <p id="gs-used" class="muted"></p>
+    <div class="field"><label for="gs-name">Guest's name</label><input id="gs-name" maxlength="60" autocomplete="off"></div>
+    <div class="field-row">
+      <div class="field"><label for="gs-born">Date of birth</label><input id="gs-born" type="date"></div>
+      <div class="field"><label for="gs-date">Day of the visit</label><input id="gs-date" type="date"></div>
+    </div>
+    <p class="hint">Guests must be 16 or older on the day they visit.</p>
+    <p id="gs-msg" class="msg" role="status"></p>
+    <button type="submit" class="btn">Book guest in</button>
+  </form>
+  <section class="card"><h2>Your guests</h2><ul id="gs-list" class="rows"></ul></section>
+</div>

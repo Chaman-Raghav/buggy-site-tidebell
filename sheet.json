@@ -1,0 +1,74 @@
+{
+  "title": "Tidebell Gym",
+  "repo_url": "https://github.com/Chaman-Raghav/buggy-site-tidebell",
+  "code_folder": "tidebell/",
+  "logins_line": "Logins (password Tidebell@2026): maya@tidebell.test member · jonas@tidebell.test trainer (same browser = same data).",
+  "default_login": "Maya (member)",
+  "logins": {
+    "35": "Jonas (trainer)",
+    "36": "Jonas, then Maya",
+    "37": "Jonas (trainer)",
+    "38": "Jonas (trainer)",
+    "39": "Jonas (trainer)",
+    "40": "Jonas (trainer)"
+  },
+  "start_pages": {
+    "1": "/timetable",
+    "2": "/timetable",
+    "3": "/timetable",
+    "4": "/home",
+    "5": "/class?id=9999",
+    "6": "/timetable",
+    "7": "/timetable",
+    "8": "/timetable",
+    "9": "/timetable",
+    "10": "/timetable",
+    "11": "/bookings",
+    "12": "/bookings",
+    "13": "/bookings",
+    "14": "/home",
+    "15": "/timetable",
+    "16": "/bookings",
+    "17": "/credits",
+    "18": "/credits",
+    "19": "/membership",
+    "20": "/membership",
+    "21": "/membership",
+    "22": "/membership",
+    "23": "/membership",
+    "24": "/guests",
+    "25": "/guests",
+    "26": "/training",
+    "27": "/training",
+    "28": "/training",
+    "29": "/visits",
+    "30": "/visits",
+    "31": "/receipt?id=2031",
+    "32": "/payments",
+    "33": "/receipt?id=2035",
+    "34": "/profile",
+    "35": "/trainer",
+    "36": "/trainer",
+    "37": "/trainer",
+    "38": "/trainer",
+    "39": "/trainer",
+    "40": "/reports"
+  },
+  "what_it_is": "A demo gym (timetable, bookings, waitlists, credits, memberships, guests, personal training, payments and a trainer area) with 40 functional bugs planted on purpose. Nothing on the site names or hints at a bug; the rules are published on /help.",
+  "logins_about": "Password Tidebell@2026: maya@tidebell.test (Maya Lind, member) · jonas@tidebell.test (Jonas Pike, trainer). Logging in as both in one browser shares the data.",
+  "example": "BUG-06 · Found by scanner? = Yes · notes = \"Booked Yoga Flow and Boxing Basics at overlapping times\" · Scan ID = 902",
+  "not_planted": [
+    [
+      "Console errors",
+      "401 on a wrong password, 404 and a JavaScript error on an unknown class (BUG-05), 400 and 409 when a form or booking is refused, 403 on the other role's pages."
+    ],
+    [
+      "Combined effects",
+      "BUG-37 also decides who gets a place when Jonas adds places; BUG-23 applies Essential's limits straight away; BUG-28 refunds the wrong price that BUG-27 charged."
+    ],
+    [
+      "Fixed clock",
+      "The gym's clock always says 09:00 on the day the session started, by design."
+    ]
+  ]
+}

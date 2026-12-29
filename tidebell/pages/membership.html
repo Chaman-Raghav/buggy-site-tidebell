@@ -1,0 +1,23 @@
+<h1>Membership</h1>
+<p id="loading" class="muted">Loading…</p>
+<div id="membership" hidden>
+  <div class="grid-2">
+    <section class="card"><h2 id="mb-plan"></h2><dl class="facts" id="mb-facts"></dl><p id="mb-ends" class="notice" hidden></p>
+      <div class="actions"><button type="button" id="mb-leave" class="btn btn-ghost">Cancel membership</button><button type="button" id="mb-stay" class="btn" hidden>Keep my membership</button></div></section>
+    <form id="mb-freeze" class="card" novalidate>
+      <h2>Freeze</h2>
+      <p id="mb-frozen" class="notice" hidden></p>
+      <div id="mb-freeze-fields">
+        <div class="field-row">
+          <div class="field"><label for="mb-from">First day</label><input id="mb-from" type="date"></div>
+          <div class="field"><label for="mb-to">Last day</label><input id="mb-to" type="date"></div>
+        </div>
+        <p class="hint">7 to 60 days. Your renewal date moves later by the same number of days.</p>
+        <button type="submit" class="btn">Plan freeze</button>
+      </div>
+      <button type="button" id="mb-unfreeze" class="btn btn-ghost" hidden>Remove freeze</button>
+      <p id="mb-freeze-msg" class="msg" role="status"></p>
+    </form>
+  </div>
+  <section class="section"><h2>Plans</h2><p id="mb-msg" class="msg" role="status"></p><div id="mb-plans" class="plan-grid"></div></section>
+</div>

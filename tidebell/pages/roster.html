@@ -1,0 +1,42 @@
+<p><a href="/trainer">← Classes</a></p>
+<p id="loading" class="muted">Loading…</p>
+<div id="roster" hidden>
+  <div class="section-head"><h1 id="ro-name"></h1><a id="ro-csv" class="btn btn-ghost btn-small">Download CSV</a></div>
+  <p id="ro-when" class="muted"></p>
+  <p id="ro-cancelled" class="notice" hidden></p>
+  <p id="ro-msg" class="msg" role="status"></p>
+  <div class="section-head"><h2 id="ro-count"></h2><p class="muted small" id="ro-hint"></p></div>
+  <div class="table-wrap">
+    <table class="table" aria-label="Roster">
+      <thead><tr><th>Name</th><th>Status</th><th>Health note</th><th></th></tr></thead>
+      <tbody id="ro-rows"></tbody>
+    </table>
+  </div>
+  <div class="grid-2 section">
+    <form id="ro-form" class="card" novalidate>
+      <h2>Class details</h2>
+      <div class="field-row">
+        <div class="field"><label for="ro-capacity">Places</label><input id="ro-capacity" inputmode="numeric" autocomplete="off"></div>
+        <div class="field"><label for="ro-room">Room</label><input id="ro-room" maxlength="40" autocomplete="off"></div>
+      </div>
+      <div class="field"><label for="ro-message">Message to members (optional)</label><textarea id="ro-message" rows="2" maxlength="200"></textarea></div>
+      <p id="ro-form-msg" class="msg" role="status"></p>
+      <button type="submit" class="btn">Save details</button>
+    </form>
+    <div class="stack">
+      <section class="card"><h2>Waitlist</h2><ol id="ro-waiting" class="list"></ol><p id="ro-nobody" class="muted" hidden>Nobody is waiting.</p></section>
+      <form id="ro-sub" class="card" novalidate>
+        <h2>Substitute</h2>
+        <div class="field"><label for="ro-trainer">Hand this class to</label><select id="ro-trainer"></select></div>
+        <p id="ro-sub-msg" class="msg" role="status"></p>
+        <button type="submit" class="btn btn-ghost">Assign</button>
+      </form>
+      <form id="ro-cancel" class="card" novalidate>
+        <h2>Cancel this class</h2>
+        <div class="field"><label for="ro-reason">Reason, shown to members</label><input id="ro-reason" maxlength="200" autocomplete="off"></div>
+        <p id="ro-cancel-msg" class="msg" role="status"></p>
+        <button type="submit" class="btn btn-danger">Cancel class</button>
+      </form>
+    </div>
+  </div>
+</div>

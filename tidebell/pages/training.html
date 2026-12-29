@@ -1,0 +1,17 @@
+<h1>Personal training</h1>
+<div class="grid-2">
+  <form id="pt-form" class="card" novalidate>
+    <h2>Book a session</h2>
+    <div class="field-row">
+      <div class="field"><label for="pt-trainer">Trainer</label><select id="pt-trainer"><option>Jonas Pike</option><option>Priya Nair</option></select></div>
+      <div class="field"><label for="pt-date">Day</label><input id="pt-date" type="date"></div>
+    </div>
+    <div class="field"><label for="pt-minutes">Length</label><select id="pt-minutes"><option value="60">60 minutes</option><option value="90">90 minutes</option></select></div>
+    <fieldset><legend>Start time</legend><div id="pt-slots"></div></fieldset>
+    <dl class="facts" id="pt-price"></dl>
+    <p class="hint">Paid with your saved card, •••• 4471.</p>
+    <p id="pt-msg" class="msg" role="status"></p>
+    <button type="submit" class="btn" id="pt-book">Book and pay</button>
+  </form>
+  <section class="card"><h2>Your sessions</h2><ul id="pt-list" class="rows"></ul><p class="hint">Cancel 24 hours or more ahead for a full refund. After that we refund half.</p></section>
+</div>

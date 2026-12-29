@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}} · Tidebell Gym</title>
+<meta name="description" content="Tidebell Gym: classes, personal training and memberships.">
+<link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/static/style.css">
+<script src="/static/core.js" defer></script>
+{{scripts}}
+</head>
+<body data-page="{{page}}" data-role="{{role}}">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="logo" href="/"><span class="logo-mark" aria-hidden="true">T</span> Tidebell <span>Gym</span></a>
+    <nav class="nav" aria-label="Main">{{nav}}</nav>
+    <span class="account">{{account}}</span>
+  </div>
+</header>
+<div class="clock"><p class="wrap">Gym time: {{clock}}</p></div>
+<main id="main" class="wrap">
+{{content}}
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-row">
+    <p><strong>Tidebell Gym</strong> · Demo gym for QA testing. Not a real gym: no real classes, people or payments.</p>
+    <p><a href="/help">Gym rules</a></p>
+  </div>
+</footer>
+<dialog id="ask" aria-labelledby="ask-title">
+  <h2 id="ask-title"></h2>
+  <p id="ask-text"></p>
+  <div class="dialog-actions">
+    <button type="button" class="btn btn-ghost" data-value="no">Go back</button>
+    <button type="button" class="btn btn-danger" data-value="yes">Yes</button>
+  </div>
+</dialog>
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>

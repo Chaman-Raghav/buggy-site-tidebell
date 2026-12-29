@@ -1,0 +1,12 @@
+<h1>Timetable</h1>
+<form id="tt-filters" class="filters card" novalidate>
+  <div class="field"><label for="tt-type">Type</label><select id="tt-type"><option value="">All types</option><option>Boxing</option><option>Cardio</option><option>Mobility</option><option>Signature</option><option>Strength</option><option>Yoga</option></select></div>
+  <div class="field"><label for="tt-trainer">Trainer</label><select id="tt-trainer"><option value="">All trainers</option></select></div>
+  <div class="field"><label for="tt-time">Time of day</label><select id="tt-time"><option value="">Any time</option><option value="morning">Morning (before 12:00)</option><option value="midday">Midday (12:00 to 16:59)</option><option value="evening">Evening (from 17:00)</option></select></div>
+</form>
+<div class="week-row"><button type="button" id="tt-prev" class="btn btn-ghost btn-small">Earlier week</button><p id="tt-week"></p><button type="button" id="tt-next" class="btn btn-ghost btn-small">Later week</button></div>
+<div id="tt-days" class="days" role="group" aria-label="Day"></div>
+<section class="card">
+  <div class="section-head"><h2 id="tt-title"></h2><p id="tt-count" class="muted" role="status" aria-live="polite"></p></div>
+  <ul id="tt-rows" class="rows"></ul>
+</section>

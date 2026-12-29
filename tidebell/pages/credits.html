@@ -1,0 +1,16 @@
+<h1>Class credits</h1>
+<div class="grid-2">
+  <div class="stack">
+    <section class="card"><h2>Your balance</h2><p class="big" id="cr-balance">–</p><p class="muted small">Credits you can use today. Signature classes cost 1 or 2.</p></section>
+    <section class="card"><h2>Your packs</h2><ul id="cr-packs" class="rows"></ul></section>
+  </div>
+  <form id="cr-form" class="card" novalidate>
+    <h2>Buy credits</h2>
+    <fieldset id="cr-shop"><legend>Pack</legend></fieldset>
+    <div class="field"><label for="cr-code">Discount code</label><div class="row"><input id="cr-code" autocomplete="off" maxlength="20" placeholder="e.g. TIDE10"><button type="button" id="cr-apply" class="btn btn-ghost">Apply</button></div><p id="cr-code-msg" class="msg" role="status"></p></div>
+    <dl class="facts" id="cr-total"></dl>
+    <p class="hint">Paid with your saved card, •••• 4471.</p>
+    <p id="cr-msg" class="msg" role="status"></p>
+    <button type="submit" class="btn" id="cr-buy">Buy credits</button>
+  </form>
+</div>

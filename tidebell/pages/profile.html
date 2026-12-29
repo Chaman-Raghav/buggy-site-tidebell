@@ -1,0 +1,17 @@
+<h1>Profile</h1>
+<div class="grid-2">
+  <form id="pf-form" class="card" novalidate>
+    <h2>Your details</h2>
+    <dl class="facts" id="pf-facts"></dl>
+    <div class="field"><label for="pf-phone">Phone</label><input id="pf-phone" type="tel" maxlength="60" autocomplete="off"></div>
+    <div class="field-row">
+      <div class="field"><label for="pf-contact">Emergency contact</label><input id="pf-contact" maxlength="60" autocomplete="off"></div>
+      <div class="field"><label for="pf-contact-phone">Their phone</label><input id="pf-contact-phone" type="tel" maxlength="60" autocomplete="off"></div>
+    </div>
+    <label class="check"><input type="checkbox" id="pf-reminders"> Remind me the day before a class</label>
+    <label class="check"><input type="checkbox" id="pf-news"> Send me gym news</label>
+    <p id="pf-msg" class="msg" role="status"></p>
+    <button type="submit" class="btn">Save</button>
+  </form>
+  <section class="card"><h2>Inductions</h2><ul id="pf-inductions" class="rows"></ul><p class="hint">Ask at reception to arrange an induction.</p></section>
+</div>
